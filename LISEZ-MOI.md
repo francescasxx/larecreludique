@@ -1,8 +1,6 @@
 # La Récré Ludique — site Web
 
-Site statique (HTML, CSS, JavaScript), sans base de données ni CMS.
-
-**Mise en ligne :** le site est hébergé sur Netlify (compte de Francesca) et relié à ce dépôt GitHub. Chaque modification poussée sur la branche `main` est publiée automatiquement sur https://larecreludique.com en moins d'une minute. Il n'y a plus de .zip à déposer.
+Site statique (HTML, CSS, JavaScript), sans base de données ni CMS. Il se publie tel quel chez n'importe quel hébergeur : Netlify, Cloudflare Pages, GitHub Pages, ou un hébergement Web classique.
 
 ## Structure
 
@@ -48,6 +46,10 @@ Les textes se modifient directement dans les fichiers .html. L'en-tête et le pi
 - `sitemap.xml` à soumettre dans Google Search Console une fois le domaine actif.
 - Recommandé après le lancement : créer une fiche Google Business Profile en mode « zone desservie » (Laval, Rive-Nord, Laurentides).
 
+## Couleurs
+
+La palette du site reprend celle du logo : charbon `#2F3433`, vert-bleu `#508383`, corail `#EB7C5C`, jaune `#FABF3B` (petites touches), ivoire `#F6F4EC`. Tout se change dans les variables en haut de `assets/css/styles.css`.
+
 ## Accessibilité
 
-Contrastes AA (le turquoise foncé `#1A7A73` sert au texte, le turquoise de marque reste décoratif), navigation au clavier, lien d'évitement vers le contenu, étiquettes de formulaire, messages d'erreur annoncés aux lecteurs d'écran, respect du réglage « réduire les animations ».
+Contrastes AA (le vert-bleu foncé `#3C6B6B` sert au texte, celui du logo reste décoratif), navigation au clavier, lien d'évitement vers le contenu, étiquettes de formulaire, messages d'erreur annoncés aux lecteurs d'écran, respect du réglage « réduire les animations ».
