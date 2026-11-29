@@ -11,22 +11,27 @@
   }
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
-  /* Le pion part de la case « Départ » et avance de trois cases au chargement. */
+  /* Le pion part de la case « Départ » et fait le tour du plateau, case par case, en boucle. */
   var board = document.querySelector(".board"), pawn = board && board.querySelector(".pawn");
   if (pawn) {
-    var path = [13, 14, 15, 16], step = 0;
+    var START = 13, TOTAL = 18, cur = START;   // cases numérotées dans le sens horaire depuis le coin supérieur gauche
     var place = function (i) {
       var sq = board.querySelector('[data-i="' + i + '"]');
       var x = sq.offsetLeft + sq.offsetWidth / 2 - pawn.getBoundingClientRect().width / 2;
       var y = sq.offsetTop + sq.offsetHeight / 2 - pawn.getBoundingClientRect().height * 0.62;
       pawn.style.transform = "translate(" + x + "px," + y + "px)";
     };
-    pawn.style.transition = "none"; place(path[0]);
+    pawn.style.transition = "none"; place(cur);
     requestAnimationFrame(function () { pawn.style.transition = ""; });
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setTimeout(function hop() { step++; place(path[step]); if (step < path.length - 1) setTimeout(hop, 420); }, 900);
+      var hop = function () {
+        if (document.hidden) { setTimeout(hop, 1000); return; }   // pause quand l'onglet n'est pas visible
+        cur = (cur + 1) % TOTAL; place(cur);
+        setTimeout(hop, cur === START ? 2600 : 1100);              // petite pause à chaque retour au Départ
+      };
+      setTimeout(hop, 1200);
     }
-    window.addEventListener("resize", function () { pawn.style.transition = "none"; place(path[step]); });
+    window.addEventListener("resize", function () { pawn.style.transition = "none"; place(cur); requestAnimationFrame(function () { pawn.style.transition = ""; }); });
   }
 
   /* ===== Formulaire ===== */
