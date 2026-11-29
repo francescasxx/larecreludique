@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réserver un atelier de jeux de société | La Récré Ludique</title>
+<meta name="description" content="Demandez une réservation ou une soumission pour un atelier de jeux de société dans votre école sur la Rive-Nord de Montréal, dans Lanaudière ou dans les Laurentides.">
+<link rel="canonical" href="https://www.larecreludique.com/reserver.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_CA"><meta property="og:site_name" content="La Récré Ludique">
+<meta property="og:title" content="Réserver un atelier de jeux de société | La Récré Ludique"><meta property="og:description" content="Demandez une réservation ou une soumission pour un atelier de jeux de société dans votre école sur la Rive-Nord de Montréal, dans Lanaudière ou dans les Laurentides."><meta property="og:url" content="https://www.larecreludique.com/reserver.html">
+<meta name="theme-color" content="#183453">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="assets/img/logo-header.png" alt="La Récré Ludique — Ateliers de jeux de société en milieu scolaire" width="297" height="160"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="ateliers.html">Nos ateliers</a></li><li><a href="bienfaits.html">Les bienfaits du jeu</a></li><li><a href="a-propos.html">À propos</a></li></ul><a class="btn btn--orange btn--small" href="reserver.html" aria-current="page">Réserver un atelier</a></nav>
+</div></header>
+<main id="contenu">
+<section class="page-head"><div class="wrap"><div><h1>Invitez La Récré Ludique dans votre école&nbsp;!</h1><p class="lead">Vous aimeriez organiser une activité originale et rassembleuse pour vos élèves&nbsp;? Remplissez le formulaire ci-dessous et nous communiquerons avec vous pour discuter de votre projet.</p></div><div class="mini-board" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section class="block block--ivory" style="padding-top:clamp(40px,5vw,64px)"><div class="wrap booking">
+  <div class="form-card">
+    <div id="form-succes" class="form-success" tabindex="-1" hidden role="status"><span class="f" aria-hidden="true"><i class="tl"></i><i class="tr"></i><i class="ml"></i><i class="mr"></i><i class="bl"></i><i class="br"></i></span><h2>Merci&nbsp;!</h2><p>Merci pour votre intérêt envers La Récré Ludique&nbsp;! Nous avons bien reçu votre demande et communiquerons avec vous dès que possible.</p></div>
+    <form id="form-reservation" action="https://formspree.io/f/xjywddrp" method="POST" novalidate>
+      <h2>Votre demande</h2>
+      <p class="muted" style="font-size:.95rem;margin-bottom:24px">Les champs marqués d'un <span class="req">*</span> sont obligatoires. L'envoi constitue une demande&nbsp;: la réservation sera officielle une fois confirmée par La Récré Ludique.</p>
+      <div id="form-erreurs" class="alert alert--error" hidden tabindex="-1" aria-live="assertive"></div>
+      <div id="form-avis" class="alert alert--warn" hidden tabindex="-1" role="alert"></div>
+      <div class="form-grid">
+        <div class="field"><label for="ecole">Nom de l'école <span class="req" aria-hidden="true">*</span></label><input id="ecole" name="ecole" type="text" required aria-describedby="ecole-erreur" autocomplete="organization" maxlength="150"><p class="error-msg" id="ecole-erreur" role="alert"></p></div>
+        <div class="field"><label for="ville">Ville <span class="req" aria-hidden="true">*</span></label><input id="ville" name="ville" type="text" required aria-describedby="ville-erreur" autocomplete="address-level2" maxlength="100"><p class="error-msg" id="ville-erreur" role="alert"></p></div>
+        <div class="field"><label for="responsable">Nom de la personne responsable <span class="req" aria-hidden="true">*</span></label><input id="responsable" name="responsable" type="text" required aria-describedby="responsable-erreur" autocomplete="name" maxlength="120"><p class="error-msg" id="responsable-erreur" role="alert"></p></div>
+        <div class="field"><label for="fonction">Fonction <span class="opt">(facultatif)</span></label><select id="fonction" name="fonction"><option value="">Choisir…</option><option>Direction</option><option>Enseignant ou enseignante</option><option>Service de garde</option><option>Autre</option></select></div>
+        <div class="field"><label for="courriel">Adresse courriel <span class="req" aria-hidden="true">*</span></label><input id="courriel" name="courriel" type="email" required aria-describedby="courriel-erreur" autocomplete="email" maxlength="150" inputmode="email"><p class="error-msg" id="courriel-erreur" role="alert"></p></div>
+        <div class="field"><label for="telephone">Numéro de téléphone <span class="opt">(facultatif)</span></label><input id="telephone" name="telephone" type="tel" aria-describedby="telephone-erreur" autocomplete="tel" inputmode="tel" placeholder="10 chiffres"><p class="error-msg" id="telephone-erreur" role="alert"></p></div>
+        <fieldset class="field full"><legend>Niveaux scolaires concernés <span class="opt">(facultatif)</span></legend><div class="chips"><label class="chip"><input type="checkbox" name="niveaux[]" value="Préscolaire"><span>Préscolaire</span></label><label class="chip"><input type="checkbox" name="niveaux[]" value="1er cycle"><span>1er cycle</span></label><label class="chip"><input type="checkbox" name="niveaux[]" value="2e cycle"><span>2e cycle</span></label><label class="chip"><input type="checkbox" name="niveaux[]" value="3e cycle"><span>3e cycle</span></label></div></fieldset>
+        <div class="field"><label for="eleves">Nombre approximatif d'élèves <span class="opt">(facultatif)</span></label><input id="eleves" name="eleves" type="number" aria-describedby="eleves-erreur" min="1" max="2000" inputmode="numeric"><p class="error-msg" id="eleves-erreur" role="alert"></p></div>
+        <div class="field"><label for="date">Date souhaitée <span class="opt">(facultatif)</span></label><input id="date" name="date" type="date" aria-describedby="date-erreur" ><p class="error-msg" id="date-erreur" role="alert"></p></div>
+        <div class="field"><label for="heures">Nombre d'heures souhaité</label><input id="heures" name="heures" type="number" aria-describedby="heures-erreur heures-aide" min="3" step="0.5" value="3" inputmode="decimal"><p class="hint" id="heures-aide">Minimum 3 heures (100 $ / heure).</p><p class="error-msg" id="heures-erreur" role="alert"></p></div>
+        <div class="field full"><label for="message">Message ou informations supplémentaires <span class="opt">(facultatif)</span></label><textarea id="message" name="message" maxlength="3000" placeholder="Horaire envisagé, nombre de classes, espace disponible…"></textarea></div>
+        <div class="hp-field" aria-hidden="true"><label for="_gotcha">Ne pas remplir ce champ</label><input class="hp-input" id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="_subject" value="Nouvelle demande d'atelier — La Récré Ludique">
+        <div class="field full"><div class="consent"><input id="consentement" name="consentement" type="checkbox" value="oui" required aria-describedby="consentement-erreur"><label for="consentement">J'accepte que La Récré Ludique utilise ces renseignements pour traiter ma demande et communiquer avec moi, conformément à la <a href="confidentialite.html">politique de confidentialité</a>. <span class="req" aria-hidden="true">*</span></label></div><p class="error-msg" id="consentement-erreur" role="alert"></p></div>
+      </div>
+      <div class="form-actions"><button class="btn btn--orange" type="submit">Envoyer ma demande</button></div>
+    </form>
+  </div>
+  <aside class="aside-card"><h2>Territoires desservis</h2>
+    <p>La Récré Ludique se déplace principalement dans les écoles de la Rive-Nord de Montréal, de Lanaudière et des Laurentides.</p>
+    <ul class="zones"><li>Rive-Nord de Montréal</li><li>Lanaudière</li><li>Laurentides</li></ul>
+    <p>Pour une école située à l'extérieur de ce territoire, nous vous invitons à communiquer avec nous afin de vérifier les possibilités.</p>
+    <hr><p class="big">100&nbsp;$ / heure</p><p style="margin:0">Réservation minimale de 3&nbsp;heures (300&nbsp;$). <a href="ateliers.html#tarifs">Détails des tarifs</a></p></aside>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="La Récré Ludique — Ateliers de jeux de société en milieu scolaire" width="1137" height="736"></a><p>Ateliers de jeux de société en milieu scolaire. Rive-Nord de Montréal, Lanaudière et Laurentides.</p></div>
+    <div><h2>Le site</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="ateliers.html">Nos ateliers</a></li><li><a href="bienfaits.html">Les bienfaits du jeu</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="reserver.html">Réserver un atelier</a></li><li><a href="confidentialite.html">Politique de confidentialité</a></li></ul></div>
+    <div><h2>Nous joindre</h2><p style="margin-top:0"><a href="mailto:info@larecreludique.com">info@larecreludique.com</a></p><p style="margin-top:8px">ou par notre <a href="reserver.html">formulaire de demande</a>.</p></div>
+  </div>
+  <p class="legal">© <span data-year>2026</span> La Récré Ludique</p>
+</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
