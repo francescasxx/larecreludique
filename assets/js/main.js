@@ -34,6 +34,19 @@
     window.addEventListener("resize", function () { pawn.style.transition = "none"; place(cur); requestAnimationFrame(function () { pawn.style.transition = ""; }); });
   }
 
+  /* Sommaire : surligner la section visible */
+  var jump = document.querySelectorAll(".jumpnav a");
+  if (jump.length && "IntersectionObserver" in window) {
+    var map = {};
+    jump.forEach(function (a) { var t = document.querySelector(a.getAttribute("href")); if (t) map[t.id] = a; });
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { jump.forEach(function (a) { a.classList.remove("active"); }); map[e.target.id].classList.add("active"); map[e.target.id].scrollIntoView({ block: "nearest", inline: "nearest" }); }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    Object.keys(map).forEach(function (id) { obs.observe(document.getElementById(id)); });
+  }
+
   /* ===== Formulaire ===== */
   var form = document.getElementById("form-reservation");
   if (!form) return;
