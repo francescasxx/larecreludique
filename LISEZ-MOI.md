@@ -25,7 +25,7 @@ Les textes se modifient directement dans les fichiers .html. L'en-tête et le pi
 | # | Élément | Où l'intégrer |
 |---|---|---|
 | 1 | **Logo** | Fait : `logo-header.png` (en-tête, sans slogan), `logo.png` (pied de page, complet), favicon et icône iPhone tirés du dé corail. Pour un rendu parfaitement net, demander le fichier vectoriel (SVG ou AI) au graphiste et remplacer les PNG. |
-| 2 | **Coordonnées** | Fait : info@larecreludique.com est dans le pied de page et la politique. Ajouter un téléphone au même endroit si souhaité. |
+| 2 | **Coordonnées** | Fait : info@larecreludique.com et 514 764-4184 dans le pied de page et sur la page Réserver. |
 | 3 | **Nom de domaine** | Fait : `https://www.larecreludique.com` est inscrit dans les 6 pages, `robots.txt` et `sitemap.xml`. |
 | 4 | **Destination du formulaire** | Fait : relié à Formspree (`https://formspree.io/f/xjywddrp`), réception à info@larecreludique.com. Vérifier dans Formspree que l.adresse de réception est confirmée. |
 | 5 | **Photographies** | Fait : 4 photos en place (accueil ×2, ateliers, à propos), en WebP dans `assets/img/`. À remplacer par de vraies photos d'ateliers quand il y en aura. |
