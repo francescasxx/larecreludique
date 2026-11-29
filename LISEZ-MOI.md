@@ -1,6 +1,8 @@
 # La Récré Ludique — site Web
 
-Site statique (HTML, CSS, JavaScript), sans base de données ni CMS. Il se publie tel quel chez n'importe quel hébergeur : Netlify, Cloudflare Pages, GitHub Pages, ou un hébergement Web classique.
+Site statique (HTML, CSS, JavaScript), sans base de données ni CMS.
+
+**Mise en ligne :** le site est hébergé sur Netlify (compte de Francesca) et relié à ce dépôt GitHub. Chaque modification poussée sur la branche `main` est publiée automatiquement sur https://larecreludique.com en moins d'une minute. Il n'y a plus de .zip à déposer.
 
 ## Structure
 
