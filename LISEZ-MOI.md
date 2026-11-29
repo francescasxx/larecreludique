@@ -28,7 +28,7 @@ Les textes se modifient directement dans les fichiers .html. L'en-tête et le pi
 | 2 | **Coordonnées** | Fait : info@larecreludique.com est dans le pied de page et la politique. Ajouter un téléphone au même endroit si souhaité. |
 | 3 | **Nom de domaine** | Fait : `https://www.larecreludique.com` est inscrit dans les 6 pages, `robots.txt` et `sitemap.xml`. |
 | 4 | **Destination du formulaire** | Fait : relié à Formspree (`https://formspree.io/f/xjywddrp`), réception à info@larecreludique.com. Vérifier dans Formspree que l.adresse de réception est confirmée. |
-| 5 | **Photographies** (5) : héros d'accueil, petits groupes, animation, table de jeux, fondatrice | Format WebP d'environ 1600 px de large, 200 à 300 Ko chacune. Chaque emplacement porte un commentaire `PHOTO` avec la balise `<img>` à décommenter. L'étiquette « Photo à venir » disparaît d'elle-même. |
+| 5 | **Photographies** | Fait : 4 photos en place (accueil ×2, ateliers, à propos), en WebP dans `assets/img/`. À remplacer par de vraies photos d'ateliers quand il y en aura. |
 | 6 | **Photo de la fondatrice** | Le texte est en place sur `a-propos.html` (à faire valider par Francesca). Il reste la photo : commentaire `PHOTO` dans le bloc `FONDATRICE`. |
 | 7 | **Modalités de déplacement** | À préciser au besoin sur `ateliers.html` (section Tarification). Le texte actuel indique qu'elles sont confirmées au moment de la réservation. |
 | 8 | **Renseignements juridiques** | `confidentialite.html` : nom et titre du responsable de la protection des renseignements personnels, son courriel, la durée de conservation et le fournisseur du formulaire. Faire valider le texte. Ajouter le NEQ dans le pied de page si on le souhaite. |
